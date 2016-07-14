@@ -5,7 +5,7 @@ Shows the command list.
 Toggles a mod if possible.
 
 ### _`.friend <add|del|remove|list>`_
-Shows the command list.
+Manage your friends.
 
 ### _`.f <add|del|remove|list>`_
 Alt for .friend.
