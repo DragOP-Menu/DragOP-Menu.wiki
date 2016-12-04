@@ -10,5 +10,6 @@ Alt for .toggle.
 ### _`.friend <add|del|remove|list>`_
 Manage your friends.
 
-### _`.f <add|del|remove|list>`_
-Alt for .friend.
+### _`.vclip <blocks>`_
+Teleports you the specified blocks down/up
+
