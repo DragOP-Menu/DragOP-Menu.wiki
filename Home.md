@@ -2,7 +2,7 @@
 
 # DragOP
 
-a Hacked Client / mod menu for MCPE inspired by many other mod menus and PC Hacked Clients, mainly Wurst.
+A Hacked Client / mod menu for MCPE inspired by many other mod menus and PC Hacked Clients, mainly Wurst.
 
 
 
